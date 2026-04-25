@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Data Science</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=VT323&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <nav class="navbar"> 
+        <div class="nav-container">
+            <div class="logo neon-glow">PYTHON DS</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio" class="nav-link active" data-section="inicio">INÍCIO</a></li>
+                <li><a href="#estudos" class="nav-link" data-section="estudos">MEUS ESTUDOS</a></li>
+                <li><a href="#resumos" class="nav-link" data-section="resumos">RESUMOS TÉCNICOS</a></li>
+                <li><a href="#eli12" class="nav-link" data-section="eli12">Explicação Simples</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">☰</div>
+        </div>
+    </nav> 
+ 
+    <main class="content">
+        <section id="inicio" class="section active">
+            <h2 class="neon-glow">PYTHON DATA SCIENCE</h2>
+            <div class="code-block">
+                Olá! Bem-vindos as anotações e aprendizados com Python para Ciência de Dados.<br>
+                Este é um sistema completo para organização dos meus aprendizados de Python.<br><br>
+                <span class="highlight">Tópicos cobertos:</span><br>
+                • Funções built-in e lambda<br>
+                • Estruturas de dados (listas, tuplas, dicionários)<br>
+                • List/Dict Comprehensions<br>
+                • Tratamento de exceções<br>
+                • Google Colab + Matplotlib<br>
+                • PIP e gerenciamento de pacotes
+            </div>
+        </section>
+
+        <section id="estudos" class="section">
+            <h2 class="neon-glow">MEUS ESTUDOS</h2>
+            <div class="exercise-grid">
+                <div class="exercise-card">
+                    <h3>🚀 Instalação Matplotlib</h3>
+                    <div class="code-block">
+!pip install matplotlib==3.7.1<br>
+import matplotlib.pyplot as plt
+                    </div>
+                </div>
+                <div class="exercise-card">
+                    <h3>📊 Gráfico de Barras</h3>
+                    <div class="code-block">
+estudantes = ['Juan', 'Maria', 'José']<br>
+notas = [9, 8.5, 6.5]<br>
+plt.bar(estudantes, notas)<br>
+plt.show()
+                    </div>
+                </div>
+                <div class="exercise-card">
+                    <h3>🎲 Random Choice</h3>
+                    <div class="code-block">
+from random import choice<br>
+estudante2 = ['Juan', 'Maria', 'José', 'Erica']<br>
+estudante = choice(estudantes2)<br>
+print(estudante)
+                    </div>
+                </div>
+                <div class="exercise-card">
+                    <h3>⚡ Função Média</h3>
+                    <div class="code-block">
+def promedio(lista):<br>
+&nbsp;&nbsp;&nbsp;&nbsp;return sum(lista) / len(lista)<br>
+notas = [9.5, 8, 7]<br>
+print(promedio(notas))
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="resumos" class="section">
+            <h2 class="neon-glow">RESUMOS TÉCNICOS</h2>
+            
+            <h3>📦 PIP & PyPI</h3>
+            <div class="code-block">
+PIP = Gerenciador de pacotes Python<br>
+PyPI = Repositório oficial (pypi.org)<br><br>
+!pip list  # Lista pacotes instalados<br>
+!pip install matplotlib==3.7.1  # Versão específica
+            </div>
+
+            <h3>🔧 Importações</h3>
+            <div class="code-block">
+import matplotlib  # Biblioteca completa<br>
+import matplotlib.pyplot as plt  # Alias<br>
+from matplotlib import pyplot as plt  # Módulo específico<br>
+from random import choice  # Função específica
+            </div>
+
+            <h3>⚙️ Funções Built-in</h3>
+            <div class="code-block">
+len()  # Tamanho<br>
+sum()  # Soma<br> 
+round()  # Arredondar<br>
+max(), min()  # Máximo, mínimo<br>
+print(), input()  # I/O
+            </div>
+
+            <h3>🐍 List Comprehension</h3>
+            <div class="code-block">
+# Médias arredondadas<br>
+medias = [round(promedio(notas), 1) for notas in Notas_Separadas]<br><br>
+# Filtrar aprovados<br>
+candidatos = [est[0] for est in  if est[1] >= 8]
+            </div>
+        </section> 
+
+        <section id="eli12" class="section">
+            <h2 class="neon-glow">Explicações simples, utilizando técnica de aprendizado "eli12"!</h2>
+            
+            <div class="exercise-card">
+                <h3>🤔 O que é PIP?</h3>
+                <p>PIP é como um "app store" do Python. Ele baixa e instala bibliotecas (pacotes) que outras pessoas criaram, pra você usar no seu código sem precisar reinventar a roda!</p>
+            </div>
+
+            <div class="exercise-card">
+                <h3>🧩 Por que usar funções?</h3>
+                <p>Funções são como "máquinas mágicas". Você coloca ingredientes (parâmetros), ela faz o trabalho sujo e te devolve o bolo pronto (return). Reutilizável e organizado!</p>
+            </div>
+
+            <div class="exercise-card">
+                <h3>📜 List Comprehension é o quê?</h3>
+                <p>É uma forma ninja de criar listas em 1 linha. Em vez de escrever 10 linhas de for/if, você faz tudo junto: <code>[resultado for item in lista if condição]</code></p>
+            </div>
+
+            <div class="exercise-card">
+                <h3>🛡️ Try/Except pra quê?</h3>
+                <p>É o cinto de segurança do seu código. Quando algo dá errado (dividir por zero, chave inexistente), ele captura o erro e continua rodando sem quebrar tudo.</p>
+            </div>
+        </section>
+    </main>
+ <script src="app.js"></script>
+</body>
+</html>
